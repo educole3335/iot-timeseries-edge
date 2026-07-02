@@ -1,0 +1,10 @@
+{
+  "project": "iot-timeseries-edge",
+  "components": {
+    "mqtt_local": {"unit": "free", "price_low": 0.0, "price_high": 0.0},
+    "influxdb_local": {"unit": "free", "price_low": 0.0, "price_high": 0.0}
+  },
+  "assumptions": {},
+  "estimated_monthly": 0.0,
+  "notes": "100% gratis. MQTT local con Mosquitto e InfluxDB open-source."
+}
